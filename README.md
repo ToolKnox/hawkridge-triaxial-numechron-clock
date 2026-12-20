@@ -153,6 +153,8 @@ The designer also published a small case for the Nano and the driver board: http
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-triaxial-numechron-clock/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=triaxial-numechron-clock)
 - [Bill of Material (PDF)](docs/Triaxial%20Numechron%20Mechanical%20Digital%20Clock%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Triaxial%20Numechron%20Mechanical%20Digital%20Clock%20-%20Build%20Guide.pdf)
 
